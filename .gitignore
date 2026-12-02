@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# YOLO weights (auto-downloaded on first run)
+*.pt
+
+# Outputs (keep the README preview)
+*_hud.jpg
+!sample_hud.jpg
+runs/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
